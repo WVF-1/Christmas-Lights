@@ -1,0 +1,10 @@
+[package]
+name = "christmas_lights"
+version = "0.1.0"
+edition = "2021"
+description = "Building Data Together: Rust Christmas lights project"
+
+[dependencies]
+plotters = { version = "0.3", default-features = false, features = ["bitmap_backend", "bitmap_encoder", "ab_glyph", "line_series", "histogram"] }
+rand = "0.8"
+rayon = "1.10"
